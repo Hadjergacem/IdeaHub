@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const form=document.querySelector('[data-auth-form]');if(form){form.addEventListener('submit',e=>{e.preventDefault();const msg=document.querySelector('#form-message');if(!form.checkValidity()){form.reportValidity();return}if(msg)msg.textContent='Formulaire valide (test Frontend seulement).';});}});
